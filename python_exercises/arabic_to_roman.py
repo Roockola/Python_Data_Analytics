@@ -4,7 +4,7 @@ def to_roman(num):
     if not 1 <= num <= 3999:
         raise ValueError("Input must be an integer between 1 and 3999")
 
-    # Create array of tuples of coreespondind roman-arabic numbers
+    # Create array of tuples of corresponding roman-arabic numbers
     # Important to order them from largest to smalest
     # Every single-letter number(except for I) has a younger brother,obtained by subtraction. Like 1000-100, 10-1 etc...
 
