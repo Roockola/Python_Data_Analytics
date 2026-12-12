@@ -3,14 +3,14 @@ Write a function that takes an integer and  returns its equivalent value in Roma
 
 Roman numerals are listed below
 
-Symbol 	Value
-I 	    1
-V 	    5
-X 	    10
-L 	    50
-C 	    100
-D 	    500
-M 	    1000
+Symbol 	Value  
+I 	    1  
+V 	    5  
+X 	    10  
+L 	    50  
+C 	    100  
+D 	    500  
+M 	    1000  
 
 
 Roman numerals are written from largest to smallest, from left to right.
